@@ -1,0 +1,12 @@
+command_id: 6F1.663.22D030|e=63,fc=1
+test_cases:
+- expected_values:
+    I3_GPS_SPD: 9
+    I3_NBT_WHL_SPD_1: 37
+    I3_NBT_WHL_SPD_2: 37
+    I3_NBT_WHL_SPD_3: 37
+    I3_NBT_WHL_SPD_4: 37
+  response: |-
+    663F1101162D0300025
+    663F121002500250025
+    663F122001400090002

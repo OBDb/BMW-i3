@@ -1,0 +1,12 @@
+command_id: 6F1.615.22DE86|e=15,fc=1
+test_cases:
+- expected_values:
+    I3_OBC_AC_V_1: 0
+    I3_OBC_AC_V_2: 0
+    I3_OBC_AC_V_3: 0
+    I3_OBC_HV_V: 376.6
+    I3_OBC_KL30_V: 14.1
+  response: |-
+    615F1100F62DE860000
+    615F12110680EB68D8E
+    615F12200000000FFFF
