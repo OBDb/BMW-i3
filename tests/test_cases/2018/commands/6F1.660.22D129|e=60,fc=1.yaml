@@ -1,0 +1,9 @@
+command_id: 6F1.660.22D129|e=60,fc=1
+test_cases:
+- expected_values:
+    I3_BC_AVG_CONS: 15.7
+    I3_BC_AVG_SPD: 27.6
+    I3_BC_RANGE: 111
+  response: |-
+    660F1100B62D129009D
+    660F1210AC800670456
