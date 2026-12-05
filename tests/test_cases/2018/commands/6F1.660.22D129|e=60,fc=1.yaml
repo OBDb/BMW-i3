@@ -7,3 +7,10 @@ test_cases:
   response: |-
     660F1100B62D129009D
     660F1210AC800670456
+- expected_values:
+    I3_BC_AVG_CONS: 15.7
+    I3_BC_AVG_SPD: 27.6
+    I3_BC_RANGE: 160
+  response: |-
+    660F1100B62D129009D
+    660F1210AC8FFFD0640
