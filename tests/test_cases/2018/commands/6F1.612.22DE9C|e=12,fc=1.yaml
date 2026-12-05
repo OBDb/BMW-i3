@@ -1,6 +1,11 @@
 command_id: 6F1.612.22DE9C|e=12,fc=1
 test_cases:
 - expected_values:
+    I3_APP: 0
+  response: |-
+    612F1100962DE9C0096
+    612F121004C0000FFFF
+- expected_values:
     I3_APP: 30.9375
   response: |-
     612F1100962DE9C0176

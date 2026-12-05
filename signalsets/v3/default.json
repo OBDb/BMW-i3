@@ -77,7 +77,7 @@
   "signals": [
     {"id": "I3_DC_PIN_COVER", "path": "Engine", "fmt": { "len": 8, "max": 1, "unit": "offon" }, "name": "DC charging pin cover open"}
   ]},
-{ "hdr": "6F1", "rax": "615", "eax": "15", "fcm1": true, "cmd": {"22": "DE84"}, "freq": 5, "dbgfilter": { "to": 2014, "years": [2016, 2018, 2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "615", "eax": "15", "fcm1": true, "cmd": {"22": "DE84"}, "freq": 5, "dbgfilter": { "to": 2014, "years": [2016, 2020], "from": 2022 },
   "signals": [
     {"id": "I3_OBC_GRID_HZ",  "path": "Engine", "fmt": {           "len": 8, "max": 63.75, "div": 4, "unit": "hertz"   }, "name": "Charger grid frequency, phase 1"},
     {"id": "I3_OBC_DERATING", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 255,             "unit": "percent" }, "name": "Charger derating"}
