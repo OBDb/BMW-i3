@@ -6,3 +6,9 @@ test_cases:
   response: |-
     61AF1100762DEA604AD
     61AF12104BFFFFFFFFF
+- expected_values:
+    I3_EM_T_1: 33.6024
+    I3_EM_T_2: 34.3044
+  response: |-
+    61AF1100762DEA6086A
+    61AF1210897FFFFFFFF
