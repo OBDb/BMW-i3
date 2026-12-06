@@ -43,6 +43,13 @@ test_cases:
     607F1100962DDBC0300
     607F121035B0064FFFF
 - expected_values:
+    I3_HVBAT_SOC: 82.1
+    I3_HVBAT_SOC_MAX: 76.6
+    I3_HVBAT_SOC_MIN: 11
+  response: |-
+    607F1100962DDBC0335
+    607F12102FE006EFFFF
+- expected_values:
     I3_HVBAT_SOC: 100
     I3_HVBAT_SOC_MAX: 88.9
     I3_HVBAT_SOC_MIN: 10
