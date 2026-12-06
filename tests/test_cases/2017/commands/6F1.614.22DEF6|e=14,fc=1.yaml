@@ -10,6 +10,14 @@ test_cases:
     614F1210000000007FF
 - expected_values:
     I3_CHG_PILOT_ACT: 1
+    I3_CHG_PILOT_DUTY: 5
+    I3_CHG_PILOT_I: 0
+    I3_CHG_READY: 1
+  response: |-
+    614F1100A62DEF60105
+    614F121000103E93AFF
+- expected_values:
+    I3_CHG_PILOT_ACT: 1
     I3_CHG_PILOT_DUTY: 50
     I3_CHG_PILOT_I: 30
     I3_CHG_READY: 1
