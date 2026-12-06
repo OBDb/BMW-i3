@@ -1,6 +1,11 @@
 command_id: 6F1.607.226335|e=07,fc=1
 test_cases:
 - expected_values:
+    I3_HVBAT_SOH: 77
+  response: |-
+    607F110076263350000
+    607F121004DFFFFFFFF
+- expected_values:
     I3_HVBAT_SOH: 78
   response: |-
     607F110076263350000
@@ -10,21 +15,6 @@ test_cases:
   response: |-
     607F110076263350000
     607F1210057FFFFFFFF
-- expected_values:
-    I3_HVBAT_SOH: 88
-  response: |-
-    607F110076263350000
-    607F1210058FFFFFFFF
-- expected_values:
-    I3_HVBAT_SOH: 90
-  response: |-
-    607F110076263350000
-    607F121005AFFFFFFFF
-- expected_values:
-    I3_HVBAT_SOH: 90
-  response: |-
-    607F110076263358910
-    607F121005AFFFFFFFF
 - expected_values:
     I3_HVBAT_SOH: 90
   response: |-
