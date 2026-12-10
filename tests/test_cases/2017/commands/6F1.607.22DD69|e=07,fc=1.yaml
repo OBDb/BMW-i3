@@ -11,10 +11,10 @@ test_cases:
     607F1100762DD690000
     607F121053FFFFFFFFF
 - expected_values:
-    I3_HVBAT_C: -144.38
+    I3_HVBAT_C: -152.75
   response: |-
     607F1100762DD69FFFF
-    607F121C79AFFFFFFFF
+    607F121C455FFFFFFFF
 - expected_values:
     I3_HVBAT_C: -40.54
   response: |-
