@@ -4,11 +4,23 @@ test_cases:
     I3_VSS: 0
   response: 660F10562D1070000
 - expected_values:
+    I3_VSS: 0
+  response: |-
+    660F10562D1070000
+
+    ERR91
+- expected_values:
     I3_VSS: 25.5
   response: 660F10562D10700FF
 - expected_values:
     I3_VSS: 128
   response: 660F10562D1070500
+- expected_values:
+    I3_VSS: 0
+  response: |-
+    660F1100B62420C002E
+    660F1210025002D002F
+    660F10562D1070000
 - expected_values:
     I3_VSS: 22.6
   response: |-
