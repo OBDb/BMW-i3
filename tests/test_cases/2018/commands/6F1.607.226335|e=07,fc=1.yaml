@@ -10,3 +10,8 @@ test_cases:
   response: |-
     607F110076263350000
     607F1210059FFFFFFFF
+- expected_values:
+    I3_HVBAT_SOH: 91
+  response: |-
+    607F110076263350000
+    607F121005BFFFFFFFF
